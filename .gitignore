@@ -1,1 +1,5 @@
 bybit-crypto-data/*
+.venv/
+catalog/
+__pycache__/
+*.pyc
