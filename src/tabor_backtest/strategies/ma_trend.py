@@ -52,6 +52,8 @@ class MATrend(Strategy):
     def _size(self, bar: Bar):
         account = self.portfolio.account(self.config.instrument_id.venue)
         equity = float(account.balance_total().as_decimal())
+        if equity <= 0:
+            return None  # account wiped out: stop trading
         notional = equity * self.config.leverage_used
         return self.instrument.make_qty(Decimal(str(notional / float(bar.close))))
 

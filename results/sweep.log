@@ -1,0 +1,140 @@
+[1/68] BTCUSDT 24/96 train: -95.6%  (21s)
+[2/68] BTCUSDT 24/96 test: -59.2%  (59s)
+[3/68] BTCUSDT 24/192 train: -91.1%  (86s)
+[4/68] BTCUSDT 24/192 test: -38.5%  (101s)
+[5/68] BTCUSDT 24/384 train: -73.5%  (122s)
+[6/68] BTCUSDT 24/384 test: -29.0%  (140s)
+[7/68] BTCUSDT 24/768 train: -95.9%  (156s)
+[8/68] BTCUSDT 24/768 test: 143.0%  (165s)
+[9/68] BTCUSDT 24/1536 train: -19.5%  (184s)
+[10/68] BTCUSDT 24/1536 test: 382.4%  (195s)
+[11/68] BTCUSDT 48/96 train: -98.3%  (214s)
+[12/68] BTCUSDT 48/96 test: -42.5%  (226s)
+[13/68] BTCUSDT 48/192 train: -89.8%  (245s)
+[14/68] BTCUSDT 48/192 test: -74.4%  (256s)
+[15/68] BTCUSDT 48/384 train: -92.1%  (269s)
+[16/68] BTCUSDT 48/384 test: -34.7%  (280s)
+[17/68] BTCUSDT 48/768 train: -96.8%  (294s)
+[18/68] BTCUSDT 48/768 test: 70.4%  (303s)
+[19/68] BTCUSDT 48/1536 train: -55.5%  (316s)
+[20/68] BTCUSDT 48/1536 test: 436.0%  (323s)
+[21/68] BTCUSDT 96/192 train: -91.9%  (337s)
+[22/68] BTCUSDT 96/192 test: -70.0%  (346s)
+[23/68] BTCUSDT 96/384 train: -89.7%  (360s)
+[24/68] BTCUSDT 96/384 test: 8.3%  (368s)
+[25/68] BTCUSDT 96/768 train: -97.4%  (379s)
+[26/68] BTCUSDT 96/768 test: 110.6%  (387s)
+[27/68] BTCUSDT 96/1536 train: -61.5%  (399s)
+[28/68] BTCUSDT 96/1536 test: 253.9%  (406s)
+[29/68] BTCUSDT 192/384 train: -97.0%  (418s)
+[30/68] BTCUSDT 192/384 test: 295.4%  (426s)
+[31/68] BTCUSDT 192/768 train: -98.6%  (438s)
+[32/68] BTCUSDT 192/768 test: 142.0%  (446s)
+[33/68] BTCUSDT 192/1536 train: -73.7%  (458s)
+[34/68] BTCUSDT 192/1536 test: 115.1%  (466s)
+[35/68] ETHUSDT 24/96 train: -88.7%  (485s)
+[36/68] ETHUSDT 24/96 test: -76.2%  (499s)
+[37/68] ETHUSDT 24/192 train: -42.5%  (522s)
+[38/68] ETHUSDT 24/192 test: -74.2%  (541s)
+[39/68] ETHUSDT 24/384 train: 519.1%  (563s)
+[40/68] ETHUSDT 24/384 test: 11.0%  (577s)
+[41/68] ETHUSDT 24/768 train: 39.4%  (593s)
+[42/68] ETHUSDT 24/768 test: -28.3%  (602s)
+[43/68] ETHUSDT 24/1536 train: 163.1%  (614s)
+[44/68] ETHUSDT 24/1536 test: -45.1%  (623s)
+[45/68] ETHUSDT 48/96 train: -64.7%  (642s)
+[46/68] ETHUSDT 48/96 test: -74.4%  (654s)
+[47/68] ETHUSDT 48/192 train: -40.7%  (670s)
+[48/68] ETHUSDT 48/192 test: -43.9%  (678s)
+[49/68] ETHUSDT 48/384 train: -52.5%  (690s)
+[50/68] ETHUSDT 48/384 test: 21.0%  (699s)
+[51/68] ETHUSDT 48/768 train: -26.2%  (713s)
+[52/68] ETHUSDT 48/768 test: -58.7%  (722s)
+[53/68] ETHUSDT 48/1536 train: 212.1%  (731s)
+[54/68] ETHUSDT 48/1536 test: -27.2%  (739s)
+[55/68] ETHUSDT 96/192 train: -68.5%  (751s)
+[56/68] ETHUSDT 96/192 test: 121.7%  (759s)
+[57/68] ETHUSDT 96/384 train: 99.7%  (772s)
+[58/68] ETHUSDT 96/384 test: -9.5%  (780s)
+[59/68] ETHUSDT 96/768 train: -35.8%  (793s)
+[60/68] ETHUSDT 96/768 test: -34.5%  (800s)
+[61/68] ETHUSDT 96/1536 train: -1.0%  (808s)
+[62/68] ETHUSDT 96/1536 test: -30.6%  (815s)
+[63/68] ETHUSDT 192/384 train: -30.5%  (824s)
+[64/68] ETHUSDT 192/384 test: 41.1%  (832s)
+[65/68] ETHUSDT 192/768 train: 13.7%  (842s)
+[66/68] ETHUSDT 192/768 test: 24.5%  (848s)
+[1m2021-12-24T07:15:00.000000000Z[0m [1;31m[ERROR] BACKTESTER-001.MATrend: Error on handling Bar(ETHUSDT-PERP.BYBIT-15-MINUTE-LAST-EXTERNAL,4092.05,4098.75,4091.00,4095.85,517.21,1640330100000000000)
+ValueError(invalid `value` less than `QUANTITY_MIN` 0.0, was -0.01)
+Traceback (most recent call last):
+  File "nautilus_trader/common/actor.pyx", line 4588, in nautilus_trader.common.actor.Actor.handle_bar
+  File "nautilus_trader/common/actor.pyx", line 573, in nautilus_trader.common.actor.Actor.on_bar
+    cpdef void on_bar(self, Bar bar):
+  File "/mnt/c/Users/Admin/Documents/tabor-backtest/src/tabor_backtest/strategies/ma_trend.py", line 41, in on_bar
+    qty = self._size(bar)
+  File "/mnt/c/Users/Admin/Documents/tabor-backtest/src/tabor_backtest/strategies/ma_trend.py", line 56, in _size
+    return self.instrument.make_qty(Decimal(str(notional / float(bar.close))))
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "nautilus_trader/model/instruments/base.pyx", line 753, in nautilus_trader.model.instruments.base.Instrument.make_qty
+  File "nautilus_trader/model/instruments/base.pyx", line 796, in nautilus_trader.model.instruments.base.Instrument.make_qty
+    return Quantity(rounded_value, precision=self.size_precision)
+  File "nautilus_trader/model/objects.pyx", line 142, in nautilus_trader.model.objects.Quantity.__init__
+[0m
+[1m2021-12-24T07:15:00.000000000Z[0m [1;31m[ERROR] BACKTESTER-001.BacktestNode: Error running backtest
+ValueError(invalid `value` less than `QUANTITY_MIN` 0.0, was -0.01)
+Traceback (most recent call last):
+  File "/root/.venvs/tabor/lib/python3.13/site-packages/nautilus_trader/backtest/node.py", line 475, in run
+    result = self._run(
+        run_config_id=config.id,
+    ...<4 lines>...
+        end=config.end,
+    )
+  File "/root/.venvs/tabor/lib/python3.13/site-packages/nautilus_trader/backtest/node.py", line 514, in _run
+    self._run_oneshot(
+    ~~~~~~~~~~~~~~~~~^
+        run_config_id=run_config_id,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        end=end,
+        ^^^^^^^^
+    )
+    ^
+  File "/root/.venvs/tabor/lib/python3.13/site-packages/nautilus_trader/backtest/node.py", line 668, in _run_oneshot
+    engine.run(start=start, end=end, run_config_id=run_config_id)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "nautilus_trader/backtest/engine.pyx", line 1374, in nautilus_trader.backtest.engine.BacktestEngine.run
+  File "nautilus_trader/backtest/engine.pyx", line 1724, in nautilus_trader.backtest.engine.BacktestEngine._run
+    self._data_engine.process(data)
+  File "nautilus_trader/data/engine.pyx", line 859, in nautilus_trader.data.engine.DataEngine.process
+  File "nautilus_trader/data/engine.pyx", line 2561, in nautilus_trader.data.engine.DataEngine._handle_data
+    self._handle_bar(data, historical)
+  File "nautilus_trader/data/engine.pyx", line 2818, in nautilus_trader.data.engine.DataEngine._handle_bar
+    self._msgbus.publish_c(topic=self._topic_cache.get_bars_topic(bar_type, historical), msg=bar)
+  File "nautilus_trader/common/component.pyx", line 2834, in nautilus_trader.common.component.MessageBus.publish_c
+  File "nautilus_trader/common/actor.pyx", line 4561, in nautilus_trader.common.actor.Actor.handle_bar
+    cpdef void handle_bar(self, Bar bar, bint historical=False):
+  File "nautilus_trader/common/actor.pyx", line 4591, in nautilus_trader.common.actor.Actor.handle_bar
+    raise
+  File "nautilus_trader/common/actor.pyx", line 4588, in nautilus_trader.common.actor.Actor.handle_bar
+    self.on_bar(bar)
+  File "nautilus_trader/common/actor.pyx", line 573, in nautilus_trader.common.actor.Actor.on_bar
+    cpdef void on_bar(self, Bar bar):
+  File "/mnt/c/Users/Admin/Documents/tabor-backtest/src/tabor_backtest/strategies/ma_trend.py", line 41, in on_bar
+    qty = self._size(bar)
+  File "/mnt/c/Users/Admin/Documents/tabor-backtest/src/tabor_backtest/strategies/ma_trend.py", line 56, in _size
+    return self.instrument.make_qty(Decimal(str(notional / float(bar.close))))
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "nautilus_trader/model/instruments/base.pyx", line 753, in nautilus_trader.model.instruments.base.Instrument.make_qty
+    cpdef Quantity make_qty(self, value, bint round_down=False):
+  File "nautilus_trader/model/instruments/base.pyx", line 796, in nautilus_trader.model.instruments.base.Instrument.make_qty
+    return Quantity(rounded_value, precision=self.size_precision)
+  File "nautilus_trader/model/objects.pyx", line 142, in nautilus_trader.model.objects.Quantity.__init__
+[0m
+Traceback (most recent call last):
+  File "/mnt/c/Users/Admin/Documents/tabor-backtest/scripts/sweep_ema.py", line 64, in <module>
+    rows.append(run(s, f, sl, w))
+                ~~~^^^^^^^^^^^^^
+  File "/mnt/c/Users/Admin/Documents/tabor-backtest/scripts/sweep_ema.py", line 48, in run
+    res = BacktestNode(configs=[cfg]).run()[0]
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
